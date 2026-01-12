@@ -1,0 +1,9 @@
+numpy
+pandas
+scipy
+PyQt5
+pyqtgraph
+neurokit2
+PyWavelets
+matplotlib
+scikit-learn
